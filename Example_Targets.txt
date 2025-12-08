@@ -1,0 +1,2 @@
+Example.com
+scanme.nmap.org

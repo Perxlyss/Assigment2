@@ -1,0 +1,24 @@
+host,port,status,banner_snippet,http_status,title,server_header,cert_subject_cn,cert_notAfter,fingerprint_tags
+Example.com,22,timeout,,,,,,,
+Example.com,80,open,"HTTP/1.0 400 Bad Request
+Server: AkamaiGHost
+Mime-Version: 1.0
+Content-Type: text/html
+Content-Length: 312
+Expires: Mon, 08 Dec 2025 19:23:49 GMT
+Date: Mon, 08 Dec 2025 19:23:49 GMT
+Connection:",200,Example Domain,,,,favicon_sha256:6f563503
+Example.com,443,open,,200,Example Domain,,*.example.com,Jan 15 23:59:59 2026 GMT,favicon_sha256:6f563503
+scanme.nmap.org,22,open,"SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13
+",,,,,,
+scanme.nmap.org,80,open,"HTTP/1.1 200 OK
+Date: Mon, 08 Dec 2025 19:23:59 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Connection: close
+Content-Type: text/html
+
+<!DOCTYPE html>
+<html la",200,Go ahead and ScanMe!,Apache/2.4.7 (Ubuntu),,,favicon_sha256:a92b20e3
+scanme.nmap.org,443,closed,,,,,,,
