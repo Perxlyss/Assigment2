@@ -1,2 +1,2 @@
-Example.com
+example.com
 scanme.nmap.org
