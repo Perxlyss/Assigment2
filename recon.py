@@ -170,7 +170,7 @@ def _get_cert_cn(cert_part):                               # Helper to extract C
             return value
     return None
 
-def analyze_tls_certificate(host: str, port: int) -> Dict[str, Any]: # Connects and extracts details from a host's TLS/SSL certificate.
+def analyse_tls_certificate(host: str, port: int) -> Dict[str, Any]: # Connects and extracts details from a host's TLS/SSL certificate.
     result: Dict[str, Any] = {"status": "NO_TLS_HANDSHAKE"}
     try:
         context = ssl.create_default_context()
@@ -315,7 +315,7 @@ def run_target_scan(host: str, ports_spec: str, do_http: bool, do_tls: bool, wor
                     port_result["http_details"] = http_prober(host, port_int, use_tls)
 
                     if do_tls and use_tls:                   # Performs TLS certificate analysis if requested and port suggests TLS.
-                        port_result["tls_cert"] = analyze_tls_certificate(host, port_int)
+                        port_result["tls_cert"] = analyse_tls_certificate(host, port_int)
 
             else:
                 if reason:
