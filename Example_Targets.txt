@@ -1,2 +1,6 @@
 example.com
 scanme.nmap.org
+demo.testfire.net
+testphp.vulnweb.com
+
+
